@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khosyi — Portfolio (Kalbar)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+    }
+    h2 {
+      color: #4CAF50;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Portofolio Khosyi</h1>
+    <p>Daerah: Kalimantan Barat</p>
+  </header>
+
+  <section>
+    <h2>Tentang Saya</h2>
+    <p>Halo, saya <strong>Khosyi</strong> dari Kalbar. Saya bisa menggunakan bahasa pemrograman Python, Java, C++, dan C#.</p>
+  </section>
+
+  <section>
+    <h2>Keahlian</h2>
+    <div class="skills">
+      <div class="card"><strong>Python</strong><br>Contoh: Script sederhana & analisis data.</div>
+      <div class="card"><strong>Java</strong><br>Contoh: Aplikasi desktop (Swing/JavaFX).</div>
+      <div class="card"><strong>C++</strong><br>Contoh: Program berbasis console & OOP.</div>
+      <div class="card"><strong>C#</strong><br>Contoh: Aplikasi Windows Forms.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Proyek</h2>
+    <div class="projects">
+      <div class="card">Program Kalkulator (Python)</div>
+      <div class="card">Sistem Login (Java)</div>
+      <div class="card">Game Console TicTacToe (C++)</div>
+      <div class="card">Aplikasi Catatan (C#)</div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Khosyi — Dibuat dengan HTML, CSS, dan cinta belajar IT.
+  </footer>
+</body>
+</html>
+
+
+# portofolio 2
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Khosyi — Kalbar</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; color: #333; }
+    header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+    section { padding: 20px; }
+    h2 { color: #4CAF50; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+    button { margin-top: 10px; padding: 8px 15px; border: none; border-radius: 5px; background: #4CAF50; color: white; cursor: pointer; }
+    button:hover { background: #45a049; }
+    .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; }
+    .modal-content { background: white; padding: 20px; border-radius: 10px; max-width: 700px; width: 90%; max-height: 80%; overflow-y: auto; }
+    .close { float: right; font-size: 20px; cursor: pointer; }
+    pre { background: #eee; padding: 10px; border-radius: 5px; text-align: left; }
+    footer { text-align: center; padding: 15px; background: #333; color: white; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Portofolio Khosyi</h1>
+    <p>Daerah: Kalimantan Barat</p>
+  </header>
+
+  <section>
+    <h2>Tentang Saya</h2>
+    <p>Halo, saya <strong>Khosyi</strong> dari Kalbar. Saya bisa Python, Java, C++, dan C#.</p>
+  </section>
+
+  <section>
+    <h2>Keahlian & Bukti Kode</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Python</h3>
+        <p>Script sederhana</p>
+        <button onclick="openModal('python')">Lihat Kode</button>
+      </div>
+      <div class="card">
+        <h3>Java</h3>
+        <p>Aplikasi console</p>
+        <button onclick="openModal('java')">Lihat Kode</button>
+      </div>
+      <div class="card">
+        <h3>C++</h3>
+        <p>Program dasar</p>
+        <button onclick="openModal('cpp')">Lihat Kode</button>
+      </div>
+      <div class="card">
+        <h3>C#</h3>
+        <p>Aplikasi sederhana</p>
+        <button onclick="openModal('csharp')">Lihat Kode</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modal-title"></h3>
+      <pre id="modal-code"></pre>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Khosyi — Portofolio IT
+  </footer>
+
+  <script>
+    const codes = {
+      python: `# Python Example
+def hello():
+    print("Halo, ini bukti Python!")
+hello()`,
+      java: `// Java Example
+public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Halo, ini bukti Java!");
+    }
+}`,
+      cpp: `// C++ Example
+#include <iostream>
+using namespace std;
+int main() {
+    cout << "Halo, ini bukti C++!" << endl;
+    return 0;
+}`,
+      csharp: `// C# Example
+using System;
+class Program {
+    static void Main() {
+        Console.WriteLine("Halo, ini bukti C#!");
+    }
+}`
+    };
+
+    function openModal(lang) {
+      document.getElementById("modal-title").innerText = lang.toUpperCase() + " Code";
+      document.getElementById("modal-code").innerText = codes[lang];
+      document.getElementById("modal").style.display = "flex";
+    }
+    function closeModal() {
+      document.getElementById("modal").style.display = "none";
+    }
+  </script>
+</body>
+</html>
+
+
+# portofolio 3
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Khosyi — Kalbar</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; color: #333; }
+    header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+    section { padding: 20px; }
+    h2 { color: #4CAF50; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+    button { margin-top: 10px; padding: 8px 15px; border: none; border-radius: 5px; background: #4CAF50; color: white; cursor: pointer; }
+    button:hover { background: #45a049; }
+    .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; }
+    .modal-content { background: white; padding: 20px; border-radius: 10px; max-width: 800px; width: 90%; max-height: 80%; overflow-y: auto; }
+    .close { float: right; font-size: 20px; cursor: pointer; }
+    pre { background: #eee; padding: 10px; border-radius: 5px; text-align: left; font-size: 14px; }
+    footer { text-align: center; padding: 15px; background: #333; color: white; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Portofolio Khosyi</h1>
+    <p>Daerah: Kalimantan Barat</p>
+  </header>
+
+  <section>
+    <h2>Tentang Saya</h2>
+    <p>Halo, saya <strong>Khosyi</strong> dari Kalbar. Saya bisa Python, Java, C++, dan C#.</p>
+  </section>
+
+  <section>
+    <h2>Bukti Keahlian — Aplikasi Mini</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Python</h3>
+        <p>Aplikasi Web Sederhana (Flask)</p>
+        <button onclick="openModal('python')">Lihat Kode</button>
+      </div>
+      <div class="card">
+        <h3>Java</h3>
+        <p>Manajemen Data Mahasiswa</p>
+        <button onclick="openModal('java')">Lihat Kode</button>
+      </div>
+      <div class="card">
+        <h3>C++</h3>
+        <p>Program Kasir</p>
+        <button onclick="openModal('cpp')">Lihat Kode</button>
+      </div>
+      <div class="card">
+        <h3>C#</h3>
+        <p>Aplikasi Kalkulator</p>
+        <button onclick="openModal('csharp')">Lihat Kode</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modal-title"></h3>
+      <pre id="modal-code"></pre>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Khosyi — Portofolio IT
+  </footer>
+
+  <script>
+    const codes = {
+      python: `# Python Flask App
+from flask import Flask
+app = Flask(__name__)
+
+students = ["Andi", "Budi", "Cici"]
+
+@app.route("/")
+def home():
+    return "<h1>Daftar Mahasiswa</h1>" + "<br>".join(students)
+
+@app.route("/add/<name>")
+def add_student(name):
+    students.append(name)
+    return f"Mahasiswa {name} ditambahkan!"
+
+if __name__ == "__main__":
+    app.run(debug=True)`,
+
+      java: `// Java Program - Manajemen Mahasiswa
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class MahasiswaApp {
+    public static void main(String[] args) {
+        ArrayList<String> daftar = new ArrayList<>();
+        daftar.add("Andi");
+        daftar.add("Budi");
+        daftar.add("Cici");
+
+        Scanner sc = new Scanner(System.in);
+        int pilih;
+        do {
+            System.out.println("\\n1. Lihat Daftar");
+            System.out.println("2. Tambah Mahasiswa");
+            System.out.println("3. Keluar");
+            System.out.print("Pilih: ");
+            pilih = sc.nextInt();
+            sc.nextLine();
+
+            if (pilih == 1) {
+                System.out.println("Daftar Mahasiswa: " + daftar);
+            } else if (pilih == 2) {
+                System.out.print("Nama baru: ");
+                String nama = sc.nextLine();
+                daftar.add(nama);
+                System.out.println("Ditambahkan!");
+            }
+        } while (pilih != 3);
+
+        sc.close();
+    }
+}`,
+
+      cpp: `// C++ Program - Kasir Sederhana
+#include <iostream>
+#include <vector>
+using namespace std;
+
+struct Item {
+    string nama;
+    int harga;
+};
+
+int main() {
+    vector<Item> daftar = { {"Roti", 5000}, {"Susu", 7000}, {"Kopi", 10000} };
+    int total = 0, pilih;
+
+    do {
+        cout << "\\nMenu Kasir:\\n";
+        for (int i = 0; i < daftar.size(); i++) {
+            cout << i+1 << ". " << daftar[i].nama << " - Rp" << daftar[i].harga << endl;
+        }
+        cout << "0. Selesai\\nPilih: ";
+        cin >> pilih;
+
+        if (pilih > 0 && pilih <= daftar.size()) {
+            total += daftar[pilih-1].harga;
+            cout << daftar[pilih-1].nama << " ditambahkan. Total: Rp" << total << endl;
+        }
+    } while (pilih != 0);
+
+    cout << "Total belanja: Rp" << total << endl;
+    return 0;
+}`,
+
+      csharp: `// C# Program - Kalkulator Console
+using System;
+
+class Kalkulator {
+    static void Main() {
+        double a, b;
+        Console.Write("Masukkan angka pertama: ");
+        a = Convert.ToDouble(Console.ReadLine());
+        Console.Write("Masukkan angka kedua: ");
+        b = Convert.ToDouble(Console.ReadLine());
+
+        Console.WriteLine("Penjumlahan: " + (a+b));
+        Console.WriteLine("Pengurangan: " + (a-b));
+        Console.WriteLine("Perkalian: " + (a*b));
+        Console.WriteLine("Pembagian: " + (a/b));
+    }
+}`
+    };
+
+    function openModal(lang) {
+      document.getElementById("modal-title").innerText = lang.toUpperCase() + " Code";
+      document.getElementById("modal-code").innerText = codes[lang];
+      document.getElementById("modal").style.display = "flex";
+    }
+    function closeModal() {
+      document.getElementById("modal").style.display = "none";
+    }
+  </script>
+</body>
+</html>
+
+# portofolio 4
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Khosyi — Kalimantan Barat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Portofolio Khosyi</h1>
+    <p>Daerah: Kalimantan Barat</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Tentang Saya</h2>
+      <p>Halo, saya <strong>Khosyi</strong> dari Kalbar. Saya menguasai Python, Java, C++, dan C#.
+         Di bawah ini ada bukti codingan asli (bukan gambar).</p>
+    </section>
+
+    <section>
+      <h2>Keahlian</h2>
+      <ul>
+        <li>Python — Aplikasi manajemen perpustakaan</li>
+        <li>Java — Sistem nilai mahasiswa</li>
+        <li>C++ — Program kasir mini market</li>
+        <li>C# — Kalkulator ilmiah</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Bukti Codingan</h2>
+      <div class="codes">
+        <a href="codes/python_project.py" target="_blank">📂 Lihat Python</a>
+        <a href="codes/java_project.java" target="_blank">📂 Lihat Java</a>
+        <a href="codes/cpp_project.cpp" target="_blank">📂 Lihat C++</a>
+        <a href="codes/csharp_project.cs" target="_blank">📂 Lihat C#</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Khosyi — Dibuat dengan HTML, CSS, dan cinta belajar IT</p>
+  </footer>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #4CAF50;
+}
+
+.codes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.codes a {
+  display: inline-block;
+  padding: 10px;
+  background: #eee;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #333;
+  transition: background 0.3s;
+}
+
+.codes a:hover {
+  background: #ddd;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #333;
+  color: white;
+  margin-top: 20px;
+}
